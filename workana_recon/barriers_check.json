@@ -1,0 +1,222 @@
+{
+  "api_jobs_accessible": true,
+  "api_freelancers_accessible": true,
+  "requires_auth": false,
+  "has_captcha": false,
+  "has_cloudflare": false,
+  "rate_limiting": false,
+  "blocked": false,
+  "details": {
+    "jobs_api_sample": [
+      {
+        "slug": "administrative-property-management-support-remote-hourly",
+        "title": "<a href=\"/job/administrative-property-management-support-remote-hourly?ref=projects_1\" target=\"_blank\" rel=\"noopener\"><span title=\"Administrative &amp; Property Management Support (Remote – Hourly)\">Administrative &amp; Property Management Support (Remote – Hourly)</span></a>",
+        "url": "#",
+        "authorName": "E. W.",
+        "description": "Administrative &amp; Property Management Support (Remote – Hourly)<br/>\n<br/>\nWe are seeking an experienced Administrative Assistant to provide hourly administrative and property management support for a real estate operation that manages residential apartments.<br/>\n<br/>\nThis collaboration involves recurring administrative tasks such as document organization, lease and insurance tracking, deadline monitoring, and coordination with vendors, service providers, and government entities. The work is remote and suited for a professional who is highly organized, detail-oriented, and comfortable handling ongoing administrative responsibilities.<br/>\n<br/>\nScope of Work<br/>\nAssist with recurring administrative and operational tasks<br/>\nManage emails, messages, and follow-ups<br/>\nTrack leases, renewals, insurance policies, and property-related deadlines<br/>\nMaintain organized tenant, unit, and compliance documentation<br/>\nAssist with communication involving vendors, insurance companies, and government entities<br/>\nTrack maintenance and service requests<br/>\nUpdate spreadsheets, logs, and administrative records<br/>\n<br/>\nDeliverables<br/>\nOrganized and up-to-date administrative records<br/>\nAccurate tracking of leases, insurance, and deadlines<br/>\nClear documentation and follow-up logs<br/>\n<br/>\nRequired Experience<br/>\nAdministrative support or virtual assistance experience<br/>\nStrong organization and attention to detail<br/>\nExperience tracking documents and deadlines<br/>\nProfessional written communication<br/>\n<br/>\nEngagement Details<br/>\nHourly collaboration<br/>\nTasks provided on an ongoing basis depending on project needs<br/>\nPossibility of continued collaboration based on performance<br/>\n<br/>\nTo Apply<br/>\nPlease include:<br/>\nA brief summary of relevant experience<br/>\nExamples of similar administrative or property management tasks<br/>\nYour availability and time zone<br /><br /><strong>Category</strong>: Admin Support<br /><strong>Subcategory</strong>: Virtual Assistant<br /><strong>Project size</strong>: Large<br />",
+        "isHourly": true,
+        "deadline": null,
+        "deadlineValue": "",
+        "isSearchFeatured": true,
+        "postedDate": "10 hours ago",
+        "lastEmployerMessage": null,
+        "isUrgent": false,
+        "projectClientPlanLabel": null,
+        "showMainDetails": true,
+        "showDescription": true,
+        "showSkills": true,
+        "skills": [
+          {
+            "anchorText": "Admin Assistant",
+            "anchorLink": "https://www.workana.com/jobs?skills=admin-assistant",
+            "isCertified": false,
+            "title": "Admin Assistant Freelance Jobs"
+          },
+          {
+            "anchorText": "Data Entry",
+            "anchorLink": "https://www.workana.com/jobs?skills=data-entry",
+            "isCertified": false,
+            "title": "Data Entry Freelance Jobs"
+          },
+          {
+            "anchorText": "Research",
+            "anchorLink": "https://www.workana.com/jobs?skills=research",
+            "isCertified": false,
+            "title": "Research Freelance Jobs"
+          },
+          {
+            "anchorText": "Customer Service",
+            "anchorLink": "https://www.workana.com/jobs?skills=customer-service",
+            "isCertified": false,
+            "title": "Customer Service Freelance Jobs"
+          },
+          {
+            "anchorText": "Email Handling",
+            "anchorLink": "https://www.workana.com/jobs?skills=email-handling",
+            "isCertified": false,
+            "title": "Email Handling Freelance Jobs"
+          },
+          {
+            "anchorText": "Telephone Handling",
+            "anchorLink": "https://www.workana.com/jobs?skills=telephone-handling",
+            "isCertified": false,
+            "title": "Telephone Handling Freelance Jobs"
+          },
+          {
+            "anchorText": "Time Management",
+            "anchorLink": "https://www.workana.com/jobs?skills=time-management",
+            "isCertified": false,
+            "title": "Time Management Freelance Jobs"
+          },
+          {
+            "anchorText": "Microsoft Excel",
+            "anchorLink": "https://www.workana.com/jobs?skills=microsoft-excel",
+            "isCertified": false,
+            "title": "Microsoft Excel Freelance Jobs"
+          }
+        ],
+        "profileLogo": "<img src=\"https://cf.wkncdn.com/static/assets/build/img/logos/default_logo_1-normal.opti.74f50d270.webp\" class=\"media-object\" alt=\"Freelancer E. W.\" width=\"60\" title=\"E. W.\" loading=\"lazy\" />",
+        "rating": {
+          "value": "0.00",
+          "label": "0.00 of 5.00"
+        },
+        "hasVerifiedPaymentMethod": true,
+        "budget": "Less than USD 15 / hour",
+        "infoImg": "<img src=\"https://cf.wkncdn.com/static/assets/build/img/svg/icon-helper.d54f3d057.svg\" width=\"17\" height=\"17\" alt=\"\" />",
+        "isInvite": false,
+        "dismissInvitationUrl": "https://www.workana.com/users/invitation_dismiss/administrative-property-management-support-remote-hourly",
+        "isLogged": false,
+        "isCompany": false,
+        "showCta": true,
+        "onboardingRoute": "https://www.workana.com/worker-onboarding-steps",
+        "showSeeMoreLink": false,
+        "shortDescription": "",
+        "hasThread": false,
+        "hasContacted": false,
+        "showReportProject": false,
+        "inboxUrl": "#",
+        "freelancerAuthDialog": {
+          "intention": "make_bid_action",
+          "initials": {
+            "label": "Place a bid",
+            "class": "btn btn-inverse",
+            "permissionsParams": {
+              "projectSlug": "administrative-property-management-support-remote-hourly"
+            }
+          },
+          "callbackRoute": null
+        },
+        "publishedDate": "Published: 10 hours ago",
+        "totalBids": "Bids: 18",
+        "country": "<a href=\"/jobs?country=US\"><img src=\"https://cf.wkncdn.com/static/assets/build/img/blank.4f4e80a62.gif\" class=\"flag flag-us\" title=\"United States\" loading=\"lazy\" alt=\"United States\" /></a><span class=\"country-name\" itemtype=\"http://data-vocabulary.org/Address\"><a href=\"/jobs?country=US\">United States</a></span>",
+        "popoverContent": "<h4><strong>E. W.</strong></h4><p>To find out more about this client, <a href=\"https://www.workana.com/login\" class=\"text-underline skyblue\" rel=\"nofollow\">log into Workana</a>.</p>"
+      },
+      {
+        "slug": "website-conversion-rate-optimization-and-bug-fixing-for-enhanced-performance",
+        "title": "<a href=\"/job/website-conversion-rate-optimization-and-bug-fixing-for-enhanced-performance?ref=projects_1\" target=\"_blank\" rel=\"noopener\"><span title=\"Website Conversion Rate Optimization and Bug Fixing for Enhanced Performance\">Website Conversion Rate Optimization and Bug Fixing for Enhanced Pe...</span></a>",
+        "url": "#",
+        "authorName": "P.",
+        "description": "We are seeking an experienced professional to significantly improve our website&#039;s conversion rate. This project involves a comprehensive review of our current website to identify and address any technical bugs or user experience issues that may be hindering conversions. The selected freelancer will be responsible for analyzing website performance data, conducting user behavior analysis, and proposing actionable strategies for Conversion Rate Optimization (CRO). Key tasks include identifying areas for improvement in user flow, landing page effectiveness, call-to-actions, and overall site usability. The goal is to implement data-driven improvements that lead to a measurable increase in conversion rates and an enhanced user experience.<br /><br /><strong>Category</strong>: Sales &amp; Marketing<br /><strong>Subcategory</strong>: SEO<br /><strong>What do you need?</strong>: Create and implement SEO plan<br />",
+        "isHourly": false,
+        "deadline": null,
+        "deadlineValue": "",
+        "isSearchFeatured": false,
+        "postedDate": "19 hours ago",
+        "lastEmployerMessage": null,
+        "isUrgent": false,
+        "projectClientPlanLabel": {
+          "title": "Max project",
+          "class": "label-max"
+        },
+        "showMainDetails": true,
+        "showDescription": true,
+        "showSkills": true,
+        "skills": [
+          {
+            "anchorText": "SEO",
+            "anchorLink": "https://www.workana.com/jobs?skills=seo-1",
+            "isCertified": false,
+            "title": "SEO Freelance Jobs"
+          },
+          {
+            "anchorText": "Google Analytics",
+            "anchorLink": "https://www.workana.com/jobs?skills=google-analytics",
+            "isCertified": false,
+            "title": "Google Analytics Freelance Jobs"
+          },
+          {
+            "anchorText": "Marketing Strategy",
+            "anchorLink": "https://www.workana.com/jobs?skills=marketing-strategy",
+            "isCertified": false,
+            "title": "Marketing Strategy Freelance Jobs"
+          },
+          {
+            "anchorText": "Customer Experience",
+            "anchorLink": "https://www.workana.com/jobs?skills=customer-experience",
+            "isCertified": false,
+            "title": "Customer Experience Freelance Jobs"
+          },
+          {
+            "anchorText": "Business Intelligence",
+            "anchorLink": "https://www.workana.com/jobs?skills=business-intelligence",
+            "isCertified": false,
+            "title": "Business Intelligence Freelance Jobs"
+          },
+          {
+            "anchorText": "Shopify",
+            "anchorLink": "https://www.workana.com/jobs?skills=shopify",
+            "isCertified": false,
+            "title": "Shopify Freelance Jobs"
+          },
+          {
+            "anchorText": "HTML",
+            "anchorLink": "https://www.workana.com/jobs?skills=html",
+            "isCertified": false,
+            "title": "HTML Freelance Jobs"
+          },
+          {
+            "anchorText": "CSS",
+            "anchorLink": "https://www.workana.com/jobs?skills=css",
+            "isCertified": false,
+            "title": "CSS Freelance Jobs"
+          }
+        ],
+        "profileLogo": "<img src=\"https://cf.wkncdn.com/static/assets/build/img/logos/default_logo_1-normal.opti.74f50d270.webp\" class=\"media-object\" alt=\"Freelancer P.\" width=\"60\" title=\"P.\" loading=\"lazy\" />",
+        "rating": {
+          "value": "4.90",
+          "label": "4.90 of 5.00"
+        },
+        "hasVerifiedPaymentMethod": true,
+        "budget": "USD 250 - 500",
+        "infoImg": "<img src=\"https://cf.wkncdn.com/static/assets/build/img/svg/icon-helper.d54f3d057.svg\" width=\"17\" height=\"17\" alt=\"\" />",
+        "isInvite": false,
+        "dismissInvitationUrl": "https://www.workana.com/users/invitation_dismiss/website-conversion-rate-optimization-and-bug-fixing-for-enhanced-performance",
+        "isLogged": false,
+        "isCompany": false,
+        "showCta": true,
+        "onboardingRoute": "https://www.workana.com/worker-onboarding-steps",
+        "showSeeMoreLink": false,
+        "shortDescription": "",
+        "hasThread": false,
+        "hasContacted": false,
+        "showReportProject": false,
+        "inboxUrl": "#",
+        "freelancerAuthDialog": {
+          "intention": "make_bid_action",
+          "initials": {
+            "label": "Place a bid",
+            "class": "btn btn-inverse",
+            "permissionsParams": {
+              "projectSlug": "website-conversion-rate-optimization-and-bug-fixing-for-enhanced-performance"
+            }
+          },
+          "callbackRoute": null
+        },
+        "publishedDate": "Published: 19 hours ago",
+        "totalBids": "Bids: 44",
+        "country": "<a href=\"/jobs?country=BR\"><img src=\"https://cf.wkncdn.com/static/assets/build/img/blank.4f4e80a62.gif\" class=\"flag flag-br\" title=\"Brazil\" loading=\"lazy\" alt=\"Brazil\" /></a><span class=\"country-name\" itemtype=\"http://data-vocabulary.org/Address\"><a href=\"/jobs?country=BR\">Brazil</a></span>",
+        "popoverContent": "<h4><strong>P.</strong></h4><p>To find out more about this client, <a href=\"https://www.workana.com/login\" class=\"text-underline skyblue\" rel=\"nofollow\">log into Workana</a>.</p>"
+      }
+    ]
+  }
+}

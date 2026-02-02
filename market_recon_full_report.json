@@ -1,0 +1,248 @@
+[
+  {
+    "name": "uShip",
+    "category": "Logistics",
+    "url": "https://www.uship.com/find/",
+    "status_code": 403,
+    "public_feed": false,
+    "detected_barriers": [
+      "Cloudflare"
+    ],
+    "notes": "Feed hidden or requires login/search interaction."
+  },
+  {
+    "name": "GetTransport",
+    "category": "Logistics",
+    "url": "https://gettransport.com/",
+    "status_code": 200,
+    "public_feed": true,
+    "detected_barriers": [],
+    "notes": "Feed likely visible without login."
+  },
+  {
+    "name": "Freightos",
+    "category": "Logistics",
+    "url": "https://www.freightos.com/",
+    "status_code": 200,
+    "public_feed": true,
+    "detected_barriers": [
+      "Cloudflare"
+    ],
+    "notes": "Feed likely visible without login."
+  },
+  {
+    "name": "Shipwell",
+    "category": "Logistics",
+    "url": "https://shipwell.com/",
+    "status_code": 200,
+    "public_feed": true,
+    "detected_barriers": [],
+    "notes": "Error: Page.screenshot: Timeout 30000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for font"
+  },
+  {
+    "name": "Echo Global",
+    "category": "Logistics",
+    "url": "https://www.echo.com/",
+    "status_code": 403,
+    "public_feed": false,
+    "detected_barriers": [],
+    "notes": "Feed hidden or requires login/search interaction."
+  },
+  {
+    "name": "SeaRates",
+    "category": "Logistics",
+    "url": "https://www.searates.com/freight/",
+    "status_code": 0,
+    "public_feed": false,
+    "detected_barriers": [],
+    "notes": "Error: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.searates.com/freight/\""
+  },
+  {
+    "name": "FreightMango",
+    "category": "Logistics",
+    "url": "https://www.freightmango.com/",
+    "status_code": 200,
+    "public_feed": true,
+    "detected_barriers": [
+      "Captcha"
+    ],
+    "notes": "Feed likely visible without login."
+  },
+  {
+    "name": "Truckstop",
+    "category": "Logistics",
+    "url": "https://truckstop.com/product/load-board/",
+    "status_code": 403,
+    "public_feed": false,
+    "detected_barriers": [],
+    "notes": "Feed hidden or requires login/search interaction."
+  },
+  {
+    "name": "123Loadboard",
+    "category": "Logistics",
+    "url": "https://www.123loadboard.com/load-board-packages/",
+    "status_code": 403,
+    "public_feed": false,
+    "detected_barriers": [],
+    "notes": "Feed hidden or requires login/search interaction."
+  },
+  {
+    "name": "Freightquote",
+    "category": "Logistics",
+    "url": "https://www.freightquote.com/",
+    "status_code": 200,
+    "public_feed": true,
+    "detected_barriers": [],
+    "notes": "Feed likely visible without login."
+  },
+  {
+    "name": "Freightera",
+    "category": "Logistics",
+    "url": "https://www.freightera.com/en/freight-search",
+    "status_code": 404,
+    "public_feed": false,
+    "detected_barriers": [],
+    "notes": "Feed hidden or requires login/search interaction."
+  },
+  {
+    "name": "FreightCenter",
+    "category": "Logistics",
+    "url": "https://www.freightcenter.com/freight-quote/",
+    "status_code": 200,
+    "public_feed": true,
+    "detected_barriers": [
+      "Captcha"
+    ],
+    "notes": "Feed likely visible without login."
+  },
+  {
+    "name": "Dat One",
+    "category": "Logistics",
+    "url": "https://www.dat.com/load-board",
+    "status_code": 200,
+    "public_feed": true,
+    "detected_barriers": [],
+    "notes": "Feed likely visible without login."
+  },
+  {
+    "name": "Workana",
+    "category": "Freelance",
+    "url": "https://www.workana.com/jobs",
+    "status_code": 200,
+    "public_feed": false,
+    "detected_barriers": [],
+    "notes": "Feed hidden or requires login/search interaction."
+  },
+  {
+    "name": "PeoplePerHour",
+    "category": "Freelance",
+    "url": "https://www.peopleperhour.com/freelance-jobs",
+    "status_code": 0,
+    "public_feed": false,
+    "detected_barriers": [],
+    "notes": "Error: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.peopleperhour.com/free"
+  },
+  {
+    "name": "Freelance.de",
+    "category": "Freelance",
+    "url": "https://www.freelance.de/Projektmarkt",
+    "status_code": 403,
+    "public_feed": false,
+    "detected_barriers": [],
+    "notes": "Feed hidden or requires login/search interaction."
+  },
+  {
+    "name": "LatHire",
+    "category": "Freelance",
+    "url": "https://lathire.com/",
+    "status_code": 200,
+    "public_feed": true,
+    "detected_barriers": [
+      "Captcha"
+    ],
+    "notes": "Feed likely visible without login."
+  },
+  {
+    "name": "CloudDevs",
+    "category": "Freelance",
+    "url": "https://clouddevs.com/",
+    "status_code": 200,
+    "public_feed": false,
+    "detected_barriers": [],
+    "notes": "Feed hidden or requires login/search interaction."
+  },
+  {
+    "name": "Virtual Latinos",
+    "category": "Freelance",
+    "url": "https://www.virtuallatinos.com/",
+    "status_code": 0,
+    "public_feed": false,
+    "detected_barriers": [],
+    "notes": "Error: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.virtuallatinos.com/\", "
+  },
+  {
+    "name": "Torre",
+    "category": "Freelance",
+    "url": "https://torre.ai/search",
+    "status_code": 0,
+    "public_feed": false,
+    "detected_barriers": [],
+    "notes": "Error: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://torre.ai/search\", waiting "
+  },
+  {
+    "name": "Airtasker",
+    "category": "Handyman",
+    "url": "https://www.airtasker.com/tasks/",
+    "status_code": 0,
+    "public_feed": false,
+    "detected_barriers": [],
+    "notes": "Error: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.airtasker.com/tasks/\","
+  },
+  {
+    "name": "TaskRabbit",
+    "category": "Handyman",
+    "url": "https://www.taskrabbit.com/",
+    "status_code": 0,
+    "public_feed": false,
+    "detected_barriers": [],
+    "notes": "Error: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.taskrabbit.com/\", wait"
+  },
+  {
+    "name": "Thumbtack",
+    "category": "Handyman",
+    "url": "https://www.thumbtack.com/",
+    "status_code": 202,
+    "public_feed": false,
+    "detected_barriers": [],
+    "notes": "Error: Page.content: Unable to retrieve content because the page is navigating and changing the content."
+  },
+  {
+    "name": "Bark",
+    "category": "Handyman",
+    "url": "https://www.bark.com/en/us/s/",
+    "status_code": 0,
+    "public_feed": false,
+    "detected_barriers": [],
+    "notes": "Error: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.bark.com/en/us/s/\", wa"
+  },
+  {
+    "name": "Angi",
+    "category": "Handyman",
+    "url": "https://www.angi.com/",
+    "status_code": 403,
+    "public_feed": false,
+    "detected_barriers": [
+      "Cloudflare"
+    ],
+    "notes": "Feed hidden or requires login/search interaction."
+  },
+  {
+    "name": "HireAHelper",
+    "category": "Handyman",
+    "url": "https://www.hireahelper.com/",
+    "status_code": 200,
+    "public_feed": true,
+    "detected_barriers": [],
+    "notes": "Feed likely visible without login."
+  }
+]

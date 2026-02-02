@@ -1,0 +1,270 @@
+[
+  {
+    "name": "uShip",
+    "url": "https://www.uship.com/find/",
+    "cat": "Logistics",
+    "type": "Unclear / Mixed",
+    "verdict": "⚠️ MANUAL",
+    "meta_title": "access denied | www.uship.com used cloudflare to restrict access"
+  },
+  {
+    "name": "GetTransport",
+    "url": "https://gettransport.com/",
+    "cat": "Logistics",
+    "type": "Error Accessing",
+    "verdict": "❌ ERROR"
+  },
+  {
+    "name": "Freightos",
+    "url": "https://www.freightos.com/",
+    "cat": "Logistics",
+    "type": "Error Accessing",
+    "verdict": "❌ ERROR"
+  },
+  {
+    "name": "Flexport",
+    "url": "https://www.flexport.com/",
+    "cat": "Logistics",
+    "type": "Unclear / Mixed",
+    "verdict": "⚠️ MANUAL",
+    "meta_title": "the supply chain logistics platform | flexport"
+  },
+  {
+    "name": "Shipwell",
+    "url": "https://shipwell.com/",
+    "cat": "Logistics",
+    "type": "Error Accessing",
+    "verdict": "❌ ERROR"
+  },
+  {
+    "name": "Echo Global",
+    "url": "https://www.echo.com/",
+    "cat": "Logistics",
+    "type": "Unclear / Mixed",
+    "verdict": "⚠️ MANUAL",
+    "meta_title": "403 forbidden"
+  },
+  {
+    "name": "Yun Qu Na",
+    "url": "https://www.yunjiglobal.com/",
+    "cat": "Logistics",
+    "type": "Error Accessing",
+    "verdict": "❌ ERROR"
+  },
+  {
+    "name": "Worldwide Logistics",
+    "url": "https://www.worldwidelogisticsgroup.com/",
+    "cat": "Logistics",
+    "type": "Unclear / Mixed",
+    "verdict": "⚠️ MANUAL",
+    "meta_title": ""
+  },
+  {
+    "name": "OlymTech",
+    "url": "http://www.olymtech.com/",
+    "cat": "Logistics",
+    "type": "Error Accessing",
+    "verdict": "❌ ERROR"
+  },
+  {
+    "name": "Shippabo",
+    "url": "https://shippabo.com/",
+    "cat": "Logistics",
+    "type": "Error Accessing",
+    "verdict": "❌ ERROR"
+  },
+  {
+    "name": "MatchLog",
+    "url": "https://www.matchlogsolutions.com/",
+    "cat": "Logistics",
+    "type": "Error Accessing",
+    "verdict": "❌ ERROR"
+  },
+  {
+    "name": "Explorate",
+    "url": "https://explorate.co/",
+    "cat": "Logistics",
+    "type": "Error Accessing",
+    "verdict": "❌ ERROR"
+  },
+  {
+    "name": "Loadsmith",
+    "url": "https://www.loadsmith.com/",
+    "cat": "Logistics",
+    "type": "Error Accessing",
+    "verdict": "❌ ERROR"
+  },
+  {
+    "name": "SeaRates",
+    "url": "https://www.searates.com/",
+    "cat": "Logistics",
+    "type": "Error Accessing",
+    "verdict": "❌ ERROR"
+  },
+  {
+    "name": "FreightMango",
+    "url": "https://www.freightmango.com/",
+    "cat": "Logistics",
+    "type": "Error Accessing",
+    "verdict": "❌ ERROR"
+  },
+  {
+    "name": "Descartes MacroPoint",
+    "url": "https://www.macropoint.com/",
+    "cat": "Logistics",
+    "type": "SaaS / Corporate Service",
+    "verdict": "⛔ SKIP",
+    "meta_title": "supply chain visibility & intelligent carrier sourcing | descartes macropoint"
+  },
+  {
+    "name": "Truckstop",
+    "url": "https://truckstop.com/",
+    "cat": "Logistics",
+    "type": "Unclear / Mixed",
+    "verdict": "⚠️ MANUAL",
+    "meta_title": "403 forbidden"
+  },
+  {
+    "name": "MyCarrierTMS",
+    "url": "https://mycarrier.io/",
+    "cat": "Logistics",
+    "type": "Error Accessing",
+    "verdict": "❌ ERROR"
+  },
+  {
+    "name": "Transvirtual",
+    "url": "https://transvirtual.com/",
+    "cat": "Logistics",
+    "type": "SaaS / Corporate Service",
+    "verdict": "⛔ SKIP",
+    "meta_title": "logistics software: save time & make more money - transvirtual"
+  },
+  {
+    "name": "FreightPOP",
+    "url": "https://freightpop.com/",
+    "cat": "Logistics",
+    "type": "Error Accessing",
+    "verdict": "❌ ERROR"
+  },
+  {
+    "name": "Pirate Ship",
+    "url": "https://www.pirateship.com/",
+    "cat": "Logistics",
+    "type": "Error Accessing",
+    "verdict": "❌ ERROR"
+  },
+  {
+    "name": "Freightnet",
+    "url": "https://www.freightnet.com/",
+    "cat": "Logistics",
+    "type": "Unclear / Mixed",
+    "verdict": "⚠️ MANUAL",
+    "meta_title": "freight quotes | freight forwarders and logistics service providers | freightnet.com"
+  },
+  {
+    "name": "Freightquote",
+    "url": "https://www.freightquote.com/",
+    "cat": "Logistics",
+    "type": "Potentially Open Marketplace",
+    "verdict": "✅ CHECK",
+    "meta_title": "freight shipping quotes - ltl & truckload with instant rates | freightquote"
+  },
+  {
+    "name": "Freightera",
+    "url": "https://www.freightera.com/",
+    "cat": "Logistics",
+    "type": "Unclear / Mixed",
+    "verdict": "⚠️ MANUAL",
+    "meta_title": "freightera: best freight quotes for canada & usa | ltl, ftl, rail"
+  },
+  {
+    "name": "FreightCenter",
+    "url": "https://www.freightcenter.com/",
+    "cat": "Logistics",
+    "type": "Unclear / Mixed",
+    "verdict": "⚠️ MANUAL",
+    "meta_title": "freight shipping quotes - ltl & full truckload | freightcenter"
+  },
+  {
+    "name": "Workana",
+    "url": "https://www.workana.com/jobs",
+    "cat": "Freelance",
+    "type": "Unclear / Mixed",
+    "verdict": "⚠️ MANUAL",
+    "meta_title": "trabajo freelance - workana.com"
+  },
+  {
+    "name": "LatHire",
+    "url": "https://lathire.com/",
+    "cat": "Freelance",
+    "type": "Potentially Open Marketplace",
+    "verdict": "✅ CHECK",
+    "meta_title": "latamhire | hire latin american talent, ai powered vetting and matching"
+  },
+  {
+    "name": "CloudDevs",
+    "url": "https://clouddevs.com/",
+    "cat": "Freelance",
+    "type": "Error Accessing",
+    "verdict": "❌ ERROR"
+  },
+  {
+    "name": "Virtual Latinos",
+    "url": "https://www.virtuallatinos.com/",
+    "cat": "Freelance",
+    "type": "Error Accessing",
+    "verdict": "❌ ERROR"
+  },
+  {
+    "name": "Torre",
+    "url": "https://torre.ai/",
+    "cat": "Freelance",
+    "type": "Error Accessing",
+    "verdict": "❌ ERROR"
+  },
+  {
+    "name": "Airtasker",
+    "url": "https://www.airtasker.com/tasks/",
+    "cat": "Handyman",
+    "type": "Unclear / Mixed",
+    "verdict": "⚠️ MANUAL",
+    "meta_title": "airtasker"
+  },
+  {
+    "name": "Thumbtack",
+    "url": "https://www.thumbtack.com/",
+    "cat": "Handyman",
+    "type": "Unclear / Mixed",
+    "verdict": "⚠️ MANUAL",
+    "meta_title": ""
+  },
+  {
+    "name": "TaskRabbit",
+    "url": "https://www.taskrabbit.com/",
+    "cat": "Handyman",
+    "type": "Error Accessing",
+    "verdict": "❌ ERROR"
+  },
+  {
+    "name": "Bark",
+    "url": "https://www.bark.com/",
+    "cat": "Handyman",
+    "type": "Error Accessing",
+    "verdict": "❌ ERROR"
+  },
+  {
+    "name": "Angi",
+    "url": "https://www.angi.com/",
+    "cat": "Handyman",
+    "type": "Unclear / Mixed",
+    "verdict": "⚠️ MANUAL",
+    "meta_title": "attention required! | cloudflare"
+  },
+  {
+    "name": "HireAHelper",
+    "url": "https://www.hireahelper.com/",
+    "cat": "Handyman",
+    "type": "Error Accessing",
+    "verdict": "❌ ERROR"
+  }
+]
