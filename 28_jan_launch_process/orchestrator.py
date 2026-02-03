@@ -1,7 +1,13 @@
+import os
+load_dotenv()
+from dotenv import load_dotenv
 import asyncio
 import sqlite3
 from aiogram import Bot, types
 from aiogram.client.default import DefaultBotProperties
+from emailer import send_job_alert
+import time
+
 from aiogram.enums import ParseMode
 
 # Импорт наших модулей
@@ -9,12 +15,12 @@ from machine_engine_ord_fl import get_matching_users
 from llm_racer_openrouter import LLMRacer
 
 # ================== НАСТРОЙКИ ==================
-BOT_TOKEN = "8376185038:AAEyP8z1ATntiydALZZ20eSJujwPsiXtD04"  # <-- ВСТАВЬ СЮДА ТОКЕН
-API_KEY = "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"
+BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")  # <-- ВСТАВЬ СЮДА ТОКЕН
+API_KEY = os.getenv("OPENROUTER_API_KEY")
 # ==================================================
 
 # Инициализация Telegram Бота
-bot = Bot(token=BOT_TOKEN, default=DefaultBotProperties(parse_mode=ParseMode.HTML))
+bot = Bot(token=os.getenv("TELEGRAM_BOT_TOKEN"), default=DefaultBotProperties(parse_mode=ParseMode.HTML))
 
 async def send_real_telegram_alert(user_id, job_title, pitch_text, job_url):
     """
@@ -55,7 +61,7 @@ async def process_new_job(job_data):
     print(f"✅ Найдено получателей: {len(matched_users)}")
 
     # Инициализация ИИ
-    racer = LLMRacer(API_KEY)
+    racer = LLMRacer(os.getenv("OPENROUTER_API_KEY"))
 
     # 2. ЭТАП: Обрабатываем каждого получателя
     for user in matched_users:
@@ -90,7 +96,29 @@ async def process_new_job(job_data):
             print(f"   Кому: {email}")
             print(f"   Тема: Заказ на {job_data['budget']} найден!")
             print(f"   Текст: {pitch_text[:100]}...")
-            # ТУТ БУДЕТ КОД SMTP SEND EMAIL
+            # --- ЛОГИКА ДЛЯ БАЗЫ 2 (Email) ---
+            print(f"📩 [3/3] ОТПРАВКА EMAIL АУТРИЧА")
+            print(f"   Кому: {email}")
+            print(f"   Тема: Заказ на {job_data['budget']} найден!")
+            
+            # 1. Отправляем письмо
+            success = send_job_alert(
+                recipient_email=email,
+                username=username,
+                job_title=job_data['title'],
+                job_url=job_url,
+                pitch_text=pitch_text,
+                budget=job_data['budget']
+            )
+
+            if success:
+                print(f"   ✅ Письмо успешно отправлено на {email}")
+            else:
+                print(f"   ❌ Не удалось отправить письмо.")
+            
+            # 2. ЗАЩИТА ОТ СПАМА
+            print(f"   ⏱ Ждем 5 сек, чтобы не спамить...")
+            time.sleep(5)
             
         elif 'client' in stage:
             # --- ЛОГИКА ДЛЯ БАЗЫ 3 (Telegram) ---

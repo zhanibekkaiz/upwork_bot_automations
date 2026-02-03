@@ -3,19 +3,21 @@ from datetime import datetime
 
 DB_FILE = "workana_sniper.db"
 
-def inject_perfect_job():
+def inject_perfect_match():
     conn = sqlite3.connect(DB_FILE)
     cursor = conn.cursor()
     
-    # Заказ, который 100% совпадет с shopify_master_br
+    # Генерируем УНИКАЛЬНЫЙ слог на основе текущего времени (секунды)
+    # Это гарантирует, что заказ будет новым и не будет конфликтовать с предыдущими
+    unique_slug = f"test-shopify-perfect-{int(datetime.now().timestamp())}"
+    
     job = {
-        "slug": "test-perfect-shopify-inject-999",
+        "slug": unique_slug,
         "title": "Otimização Crítica e Aumento de Vendas em Loja Shopify",
         "budget": "USD 500 - 1.000", 
         "bids_count": 0,
         "country": "BR",
         "language": "pt",
-        # "url": "http://workana.com/job/test", # <-- УБРАЛ ЭТУ СТРОКУ
         "first_seen": datetime.now()
     }
     
@@ -30,12 +32,12 @@ def inject_perfect_job():
         print(f"   Slug: {job['slug']}")
         print(f"   Title: {job['title']}")
         print(f"   Статус: processed = 0")
-        print(f"\n👀 ЖДИ 10-15 СЕКУНД. Воркер ДОЛЖЕН его подхватить и отправить в TG!")
+        print(f"\n👀 ЖДИ 10-20 СЕКУНД. Воркер его подхватит.")
         
-    except sqlite3.IntegrityError:
-        print("⚠️ Такой заказ уже есть (возможно, ты запускал тест раньше).")
+    except Exception as e:
+        print(f"❌ Ошибка при записи в БД: {e}")
     
     conn.close()
 
 if __name__ == "__main__":
-    inject_perfect_job()
+    inject_perfect_match()

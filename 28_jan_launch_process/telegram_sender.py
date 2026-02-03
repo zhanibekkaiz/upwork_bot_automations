@@ -1,10 +1,13 @@
+import os
+load_dotenv()
+from dotenv import load_dotenv
 import asyncio
 from aiogram import Bot, types
 from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ParseMode
 
 # Вставь сюда токен, который выдал BotFather
-BOT_TOKEN = "8376185038:AAEyP8z1ATntiydALZZ20eSJujwPsiXtD04"
+BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
 
 # Тестовый ID клиента (в реальности он будет браться из БД)
 TEST_USER_ID = 252776402 
